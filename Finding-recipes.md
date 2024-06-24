@@ -1,1 +1,1 @@
-The OE layer index at [layers.openembedded.org](https://layers.openembedded.org/layerindex/branch/master/layers/) lists all known layers and the recipes they contain, so searching that should bring up the meta-python layer that you can add to your build and use recipes from.
+The OE layer index at [layers.openembedded.org](https://layers.openembedded.org/layerindex/branch/master/layers/) lists all known layers and the recipes they contain.
