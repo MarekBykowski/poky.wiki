@@ -1,3 +1,4 @@
 Welcome to the poky wiki!
 
-[[Finding recipes]]  
+[[Finding layers and recipes]]  
+[[pipoe - tool for writing a recipe of a Python package]]  
