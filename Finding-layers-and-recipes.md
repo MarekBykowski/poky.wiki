@@ -1,1 +1,0 @@
-The OE layer index at [layers.openembedded.org](https://layers.openembedded.org/layerindex/branch/master/layers/) lists all known layers and the recipes they contain.
